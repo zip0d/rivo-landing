@@ -1,0 +1,427 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rivo — магазин одежды и аксессуаров</title>
+  <meta name="description" content="Rivo — интернет-магазин одежды и аксессуаров. Бестселлеры, коллекции, честные цены и быстрая доставка." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="top">
+  
+  
+<header class="header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">ri<span>vo</span></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#bestsellers" class="active">Бестселлеры</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#sale">Скидки</a>
+      <a href="#categories">Коллекции</a>
+      <a href="#feedback">Отзывы</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" aria-label="Поиск">🔍</button>
+      <button class="icon-btn" type="button" aria-label="Избранное">♡</button>
+      <button class="icon-btn" type="button" aria-label="Корзина">🛍</button>
+      <a class="btn btn-primary" href="#catalog">Смотреть каталог</a>
+    </div>
+  </div>
+</header>
+  
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <span class="hero-badge">Новая коллекция уже в продаже</span>
+      <h1>Откройте и найдите <em>свою моду</em> с Rivo</h1>
+      <p class="hero-sub">Одежда, которая подчёркивает индивидуальность. Тщательно отобранные вещи, честные цены и доставка по всей России.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="#catalog">Начать покупки</a>
+        <a class="btn btn-outline" href="#bestsellers">Бестселлеры</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>12K+</strong>
+          <span>довольных клиентов</span>
+        </div>
+        <div class="hero-stat">
+          <strong>850+</strong>
+          <span>товаров в каталоге</span>
+        </div>
+        <div class="hero-stat">
+          <strong>4.9</strong>
+          <span>средняя оценка</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img
+        class="hero-photo"
+        src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=80"
+        alt="Модель в стильном образе из новой коллекции Rivo"
+        loading="eager"
+      />
+      <div class="hero-card hero-card-1">
+        <span class="dot">✓</span>
+        <div>
+          <strong>Бесплатная доставка</strong>
+          <span>при заказе от 5 000 ₽</span>
+        </div>
+      </div>
+      <div class="hero-card hero-card-2">
+        <span class="dot">★</span>
+        <div>
+          <strong>Новинки каждую неделю</strong>
+          <span>успейте первыми</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Rivo Fashion</span>
+    <span>Новая коллекция</span>
+    <span>Бесплатная доставка</span>
+    <span>Натуральные ткани</span>
+    <span>Rivo Fashion</span>
+    <span>Новая коллекция</span>
+    <span>Бесплатная доставка</span>
+    <span>Натуральные ткани</span>
+  </div>
+</div>
+  
+<section class="section" id="bestsellers">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Хиты продаж</span>
+      <h2>Бестселлеры этой недели</h2>
+      <p class="section-desc">Вещи, которые чаще всего выбирают наши клиенты. Покупайте, пока есть ваш размер.</p>
+    </div>
+    <div class="grid-4">
+      <article class="product">
+        <div class="product-media">
+          <span class="product-tag">Хит</span>
+          <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=600&q=80" alt="Кашемировый свитер oversize" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Трикотаж</span>
+          <h3 class="product-name">Кашемировый свитер oversize</h3>
+          <div class="product-foot">
+            <span class="product-price">6 900 ₽</span>
+            <a class="product-link" href="#catalog">В корзину</a>
+          </div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-media">
+          <span class="product-tag dark">-20%</span>
+          <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80" alt="Пальто-халат из шерсти" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Верхняя одежда</span>
+          <h3 class="product-name">Пальто-халат из шерсти</h3>
+          <div class="product-foot">
+            <span class="product-price">14 400 ₽ <s>18 000 ₽</s></span>
+            <a class="product-link" href="#catalog">В корзину</a>
+          </div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-media">
+          <span class="product-tag">Новинка</span>
+          <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=600&q=80" alt="Платье-миди в клетку" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Платья</span>
+          <h3 class="product-name">Платье-миди в клетку</h3>
+          <div class="product-foot">
+            <span class="product-price">8 200 ₽</span>
+            <a class="product-link" href="#catalog">В корзину</a>
+          </div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-media">
+          <span class="product-tag">Хит</span>
+          <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80" alt="Кожаные ботинки челси" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Обувь</span>
+          <h3 class="product-name">Ботинки челси на шнуровке</h3>
+          <div class="product-foot">
+            <span class="product-price">11 500 ₽</span>
+            <a class="product-link" href="#catalog">В корзину</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="controls">
+      <button class="ctrl" type="button" aria-label="Предыдущая подборка">←</button>
+      <button class="ctrl" type="button" aria-label="Следующая подборка">→</button>
+    </div>
+  </div>
+</section>
+  
+<section class="section section-alt" id="catalog">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Каталог</span>
+      <h2>Весь ассортимент</h2>
+      <p class="section-desc">От базового трикотажа до вечерних нарядов — соберите образ на любой случай.</p>
+    </div>
+    <div class="grid-3">
+      <article class="product">
+        <div class="product-media">
+          <span class="product-tag">Новинка</span>
+          <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=600&q=80" alt="Блуза из шёлка" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Рубашки и блузы</span>
+          <h3 class="product-name">Блуза из натурального шёлка</h3>
+          <div class="product-foot">
+            <span class="product-price">5 800 ₽</span>
+            <a class="product-link" href="#catalog">В корзину</a>
+          </div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-media">
+          <span class="product-tag dark">-15%</span>
+          <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=600&q=80" alt="Джинсы прямого кроя" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Деним</span>
+          <h3 class="product-name">Джинсы прямого кроя</h3>
+          <div class="product-foot">
+            <span class="product-price">5 950 ₽ <s>7 000 ₽</s></span>
+            <a class="product-link" href="#catalog">В корзину</a>
+          </div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-media">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=600&q=80" alt="Пальто оверсайз camel" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Верхняя одежда</span>
+          <h3 class="product-name">Пальто оверсайз camel</h3>
+          <div class="product-foot">
+            <span class="product-price">16 900 ₽</span>
+            <a class="product-link" href="#catalog">В корзину</a>
+          </div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-media">
+          <span class="product-tag">Хит</span>
+          <img src="https://images.unsplash.com/photo-1583846730268-0f4d8e4b7a1a?auto=format&fit=crop&w=600&q=80" alt="Платье-комбинация" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Платья</span>
+          <h3 class="product-name">Платье-комбинация атласное</h3>
+          <div class="product-foot">
+            <span class="product-price">7 400 ₽</span>
+            <a class="product-link" href="#catalog">В корзину</a>
+          </div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-media">
+          <img src="https://images.unsplash.com/photo-1591251069781-7f5c9d30e8d6?auto=format&fit=crop&w=600&q=80" alt="Юбка плиссе миди" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Юбки</span>
+          <h3 class="product-name">Юбка плиссе миди</h3>
+          <div class="product-foot">
+            <span class="product-price">4 900 ₽</span>
+            <a class="product-link" href="#catalog">В корзину</a>
+          </div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-media">
+          <span class="product-tag dark">-25%</span>
+          <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=600&q=80" alt="Сумка кросс-боди" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <span class="product-cat">Аксессуары</span>
+          <h3 class="product-name">Сумка кросс-боди</h3>
+          <div class="product-foot">
+            <span class="product-price">5 250 ₽ <s>7 000 ₽</s></span>
+            <a class="product-link" href="#catalog">В корзину</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="controls">
+      <a class="btn btn-primary" href="#top">Показать ещё</a>
+    </div>
+  </div>
+</section>
+  
+<section class="section" id="sale">
+  <div class="container">
+    <div class="promo">
+      <div class="promo-inner">
+        <div class="promo-media">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="Модели в образах со скидкой до 40%" loading="lazy" />
+        </div>
+        <div class="promo-text">
+          <span class="eyebrow">Только 7 дней</span>
+          <h2>Скидки до 40% на зимнюю коллекцию</h2>
+          <p>Успейте обновить гардероб по выгодным ценам. Промокод действует на весь ассортимент, кроме аксессуаров.</p>
+          <span class="promo-code">RIVO40</span>
+          <div>
+            <a class="btn btn-primary" href="#catalog">Получить скидку</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Коллекции</span>
+      <h2>Выберите свою категорию</h2>
+      <p class="section-desc">Соберите гардероб по категориям — от трикотажа до аксессуаров.</p>
+    </div>
+    <div class="cat-grid">
+      <a class="cat-card" href="#catalog">
+        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=700&q=80" alt="Коллекция платья" loading="lazy" />
+        <div class="cat-card-body">
+          <h3>Платья</h3>
+          <span>128 товаров</span>
+        </div>
+      </a>
+      <a class="cat-card" href="#catalog">
+        <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=700&q=80" alt="Коллекция трикотаж" loading="lazy" />
+        <div class="cat-card-body">
+          <h3>Трикотаж</h3>
+          <span>96 товаров</span>
+        </div>
+      </a>
+      <a class="cat-card" href="#catalog">
+        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80" alt="Коллекция верхняя одежда" loading="lazy" />
+        <div class="cat-card-body">
+          <h3>Верхняя одежда</h3>
+          <span>74 товара</span>
+        </div>
+      </a>
+      <a class="cat-card" href="#catalog">
+        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=80" alt="Коллекция обувь" loading="lazy" />
+        <div class="cat-card-body">
+          <h3>Обувь</h3>
+          <span>112 товаров</span>
+        </div>
+      </a>
+      <a class="cat-card" href="#catalog">
+        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=700&q=80" alt="Коллекция джинсы" loading="lazy" />
+        <div class="cat-card-body">
+          <h3>Деним</h3>
+          <span>88 товаров</span>
+        </div>
+      </a>
+      <a class="cat-card" href="#catalog">
+        <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=700&q=80" alt="Коллекция аксессуары" loading="lazy" />
+        <div class="cat-card-body">
+          <h3>Аксессуары</h3>
+          <span>143 товара</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+  
+<section class="section section-alt" id="feedback">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Отзывы</span>
+      <h2>Что говорят клиенты</h2>
+      <p class="section-desc">Реальные оценки покупателей Rivo — более 12 000 отзывов.</p>
+    </div>
+    <div class="review-grid">
+      <figure class="review">
+        <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+        <blockquote>«Заказывала кашемировый свитер — качество превзошло ожидания. Ткань мягкая, цвет точно как на фото. Доставка за два дня!»</blockquote>
+        <figcaption>
+          <span class="avatar" aria-hidden="true">А</span>
+          <div>
+            <strong>Анна Смирнова</strong>
+            <span>Москва</span>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="review">
+        <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+        <blockquote>«Наконец нашла магазин, где можно собрать целостный гардероб. Пальто сидит идеально, вернула только одну вещь из трёх — и то из-за размера.»</blockquote>
+        <figcaption>
+          <span class="avatar" aria-hidden="true">Д</span>
+          <div>
+            <strong>Дмитрий Ковалёв</strong>
+            <span>Санкт-Петербург</span>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="review">
+        <div class="review-stars" aria-label="Оценка 4 из 5">★★★★☆</div>
+        <blockquote>«Отличный сервис: быстрая доставка, аккуратная упаковка, лёгкий возврат. Платье-комбинация стало любимой — но хочу отметить, что размерная сетка чуть тянется.»</blockquote>
+        <figcaption>
+          <span class="avatar" aria-hidden="true">Е</span>
+          <div>
+            <strong>Екатерина Волкова</strong>
+            <span>Казань</span>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+  
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-col footer-brand">
+      <a class="logo logo-light" href="index.html">ri<span>vo</span></a>
+      <p>Магазин одежды и аксессуаров. Тщательно отобранные вещи, честные цены и забота о каждом клиенте.</p>
+      <div class="footer-social">
+        <a href="#top" aria-label="ВКонтакте">VK</a>
+        <a href="#top" aria-label="Telegram">TG</a>
+        <a href="#top" aria-label="YouTube">YT</a>
+      </div>
+    </div>
+    <nav class="footer-col" aria-label="Каталог в подвале">
+      <h4>Каталог</h4>
+      <a href="#bestsellers">Бестселлеры</a>
+      <a href="#catalog">Все товары</a>
+      <a href="#categories">Коллекции</a>
+      <a href="#sale">Скидки</a>
+    </nav>
+    <nav class="footer-col" aria-label="Покупателям в подвале">
+      <h4>Покупателям</h4>
+      <a href="#top">Доставка и оплата</a>
+      <a href="#top">Возврат и обмен</a>
+      <a href="#top">Таблица размеров</a>
+      <a href="#feedback">Отзывы</a>
+    </nav>
+    <div class="footer-col">
+      <h4>Контакты</h4>
+      <a href="tel:+78001234567">8 (800) 123-45-67</a>
+      <a href="mailto:hello@rivo.ru">hello@rivo.ru</a>
+      <span>Ежедневно с 9:00 до 21:00</span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <span>© 2026 Rivo. Все права защищены.</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
